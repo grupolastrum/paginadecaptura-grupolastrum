@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lastrum — Recebido</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60'%3E%3Ccircle cx='50' cy='30' r='20' fill='none' stroke='%2310302A' stroke-width='4'/%3E%3Cline x1='14' y1='30' x2='86' y2='30' stroke='%2310302A' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --forest:#10302A;
+    --forest-deep:#0A241F;
+    --cream:#FAF9F4;
+    --brass:#C2A15C;
+    --brass-lt:#DDC48A;
+    --muted:#9FB2A8;
+    --muted-dim:#6C8177;
+    --border:#22443B;
+    --card:#183A32;
+    --card-line:#274b41;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;background:
+      radial-gradient(120% 70% at 100% -5%,rgba(194,161,92,.14),transparent 55%),
+      radial-gradient(90% 60% at 0% 105%,rgba(10,36,31,.6),transparent 60%),
+      var(--forest);
+    color:var(--cream);font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:17px;line-height:1.55;
+    -webkit-font-smoothing:antialiased;display:flex;flex-direction:column;align-items:center;
+    padding:34px 24px 48px}
+  h1,h2{font-family:"Jost",sans-serif;margin:0;line-height:1.08;letter-spacing:-.01em;font-weight:600}
+  p{margin:0}
+
+  .logo{display:flex;align-items:center;gap:11px;margin-bottom:44px}
+  .logo svg{width:32px;height:auto;color:var(--cream)}
+  .logo .wm{font-family:"Jost";font-weight:500;letter-spacing:.2em;font-size:17px;color:var(--cream)}
+
+  .col{width:100%;max-width:560px;display:flex;flex-direction:column}
+
+  .check{width:60px;height:60px;border-radius:50%;border:2px solid var(--brass);
+    display:grid;place-items:center;margin-bottom:26px;
+    box-shadow:0 0 0 6px rgba(194,161,92,.08)}
+  .check svg{width:28px;height:28px;color:var(--brass-lt)}
+
+  h1{font-size:clamp(30px,7vw,40px)}
+  .intro{color:var(--muted);font-size:19px;margin-top:16px}
+
+  .eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--brass);font-weight:500;display:inline-flex;align-items:center;gap:10px;
+    margin-bottom:16px}
+  .eyebrow::before{content:"";width:20px;height:1px;background:var(--brass);display:inline-block}
+
+  .card{background:var(--card);border:1px solid var(--card-line);border-radius:5px;
+    padding:26px 24px;margin-top:34px}
+  .card p{color:var(--cream)}
+  .card p + p{margin-top:14px}
+  .card .soft{color:var(--muted);font-size:16px}
+  .card b{color:var(--brass-lt);font-weight:600}
+
+  .watch{display:flex;gap:14px;align-items:flex-start;margin-top:20px;
+    background:rgba(194,161,92,.08);border:1px solid var(--border);border-radius:4px;padding:18px 20px}
+  .watch .ic{flex:none;color:var(--brass-lt);margin-top:1px}
+  .watch p{font-size:15.5px;color:var(--cream)}
+
+  .divider{height:1px;background:var(--border);margin:40px 0 34px}
+
+  .recap .list{margin-top:20px;display:flex;flex-direction:column;gap:14px}
+  .recap .list div{display:flex;gap:13px;align-items:flex-start;font-size:17px;color:var(--cream)}
+  .recap .list .ck{color:var(--brass);font-family:"Jost";font-weight:700;flex:none;margin-top:1px}
+  .recap .meta{margin-top:22px;font-family:"IBM Plex Mono";font-size:13px;letter-spacing:.03em;color:var(--muted)}
+  .recap .norisk{margin-top:14px;color:var(--muted);font-size:16px}
+
+  .signoff{margin-top:40px;font-family:"Jost";font-weight:600;font-size:22px;color:var(--cream)}
+
+  .foot{margin-top:44px;font-family:"IBM Plex Mono";font-size:11px;color:var(--muted-dim);letter-spacing:.05em;text-align:center}
+
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+  <span class="logo">
+    <svg viewBox="0 0 100 60" aria-hidden="true"><circle cx="50" cy="30" r="20" fill="none" stroke="currentColor" stroke-width="4"/><line x1="14" y1="30" x2="86" y2="30" stroke="currentColor" stroke-width="4"/></svg>
+    <span class="wm">LASTRUM</span>
+  </span>
+
+  <div class="col">
+    <div class="check" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+
+    <h1>Recebido. Deu tudo certo.</h1>
+    <p class="intro">Sua resposta chegou pra gente, e o próximo passo já está em andamento.</p>
+
+    <div class="card">
+      <span class="eyebrow">O que acontece agora</span>
+      <p>Um especialista do nosso time vai analisar o que você respondeu e te chamar no WhatsApp, no número que você deixou, <b>em até 48 horas.</b></p>
+      <p class="soft">Não é atendente, não é robô. É o próprio time que conduz os diagnósticos.</p>
+      <div class="watch">
+        <span class="ic" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 3a9 9 0 00-7.7 13.6L3 21l4.5-1.3A9 9 0 1012 3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        </span>
+        <p>Fica de olho no WhatsApp nas próximas horas. A mensagem vai chegar de um número que você ainda não tem salvo, então pode cair como desconhecido.</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="recap">
+      <span class="eyebrow">Enquanto isso, só pra você lembrar do que vem</span>
+      <div class="list">
+        <div><span class="ck">→</span> Onde exatamente o seu faturamento está travando hoje.</div>
+        <div><span class="ck">→</span> Por que seu marketing traz curioso, em vez de cliente.</div>
+      </div>
+      <p class="meta">40 minutos, em vídeo. De graça, e sem compromisso.</p>
+      <p class="norisk">Mesmo que a gente não trabalhe junto, você sai com uma clareza que não tinha antes de preencher.</p>
+    </div>
+
+    <p class="signoff">Até daqui a pouco.</p>
+  </div>
+
+  <div class="foot">LASTRUM — Demanda de venda, não demanda de lead.</div>
+</body>
+</html>
